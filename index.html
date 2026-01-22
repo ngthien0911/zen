@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <title>Sea Tawinan</title>
+    <link rel="icon" type="image/png" href="images/faviconsea.png">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"> <!-- Không có dòng này → mobile bị zoom / bể layout -->
+    
+
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&family=Playfair+Display:wght@500;700&display=swap" rel="stylesheet"> <!-- Dòng 1: lấy font chữ đẹp từ Google -->
+
+    <link rel="stylesheet" href="style.css"> <!-- Liên kết file CSS bên ngoài -->
+</head>
+<body>
+
+<header class="hero">
+    <img src="images/sea6.jpg" class="hero-img">
+    <nav> <!-- Thanh điều hướng -->
+        <h2>Sea Tawinan</h2>
+        <ul>
+            <li><a href="#about">About</a></li> <!-- Liên kết đến phần "About" trong trang -->
+            <li><a href="#works">Works</a></li>
+            <li><a href="#gallery">Gallery</a></li>
+            <li><a href="#video">Video</a></li>
+            <li><a href="#fan">Fan</a></li>
+        </ul>
+    </nav>
+    
+    <div class="hero-content fade"> <!--hero-content: khối chữ giữa ảnh |fade: class dùng cho animation khi load |Xóa fade → không còn hiệu ứng-->
+        <h1>SEA TAWINAN</h1>
+        <p>Thai Actor | Last Twilight</p>
+        <a href="#about" class="btn">For Sea 💙</a>
+    </div>
+    
+    <div class="hero-content fade">
+        <h1>SEA TAWINAN</h1>
+        <p>Thai Actor | Last Twilight</p>
+        <a class="btn">For Sea 💙</a>
+    </div>
+</header>
+    
+
+    
+
+
+<section id="about" class="fade"> <!--section: nội dung chính;section: chia trang thành từng khu|id="about":Phải trùng với href="#about"|class="fade":Dùng cho JS bắt sự kiện cuộn-->
+    <h2>About Sea</h2>
+    <p class="center"> <!--class="center": canh giữa + giới hạn chiều rộng đoạn văn-->
+        Sea Tawinan Anukoolprasert là diễn viên Thái Lan trực thuộc GMMTV,
+        nổi bật qua series BL <b>Last Twilight</b> với hình tượng ấm áp,
+        sâu lắng và giàu cảm xúc.
+    </p>
+</section>
+
+<section id="works" class="fade">
+    <h2>Drama & Works</h2>
+    <div class="cards"> <!--1 cards = 1 pim/ dự án-->
+        <div class="card">
+            <img src="images/LT.jpg"> <!--img: hình ảnh-->
+            <h3>Last Twilight</h3>
+            <p>BL Series – 2023</p>
+        </div>
+
+        <div class="card">
+            <img src="images/MMP.jpg">
+            <h3>My Magic Prophecy</h3>
+            <p>BL Series - 2025</p>
+        </div>
+    </div>
+</section>
+
+<section id="gallery" class="fade">
+    <h2>Sea Tawinan💙</h2>
+    <div class="gallery">
+        <img src="images/sea1.jpg" alt="Sea Tawinan">
+        <img src="images/sea2.jpg" alt="Sea Tawinan">
+        <img src="images/sea3.jpg" alt="Sea Tawinan">
+        <img src="images/sea4.jpg" alt="Sea Tawinan">
+    </div>
+</section>
+
+<section id="video" class="fade">
+    <h2>Trailers Series</h2>
+
+    <div class="video-grid">
+        <!-- Last Twilight -->
+        <div class="video-item">
+            <h3>Last Twilight</h3>
+            <iframe 
+                src="https://www.youtube.com/embed/m9Tw9gY3kmQ"
+                allowfullscreen>
+            </iframe>
+        </div>
+
+        <!-- My Magic Prophecy -->
+        <div class="video-item">
+            <h3>My Magic Prophecy</h3>
+            <iframe 
+                src="https://www.youtube.com/embed/vowe0tx6BZg"
+                allowfullscreen>
+            </iframe>
+        </div>
+    </div>
+</section>
+
+
+<section id="fan" class="fade fan-box">
+    <h2><b>zen_zZ Message</b></h2>
+    <p>
+        “Last Twilight không chỉ là một bộ phim,
+        mà là nơi Sea Tawinan chạm đến trái tim người xem.”
+    </p>
+</section>
+
+<footer>
+    <p>
+        Fanmade website for 
+        <span class ="glow">Sea Tawinan_</span>
+        <span class = "glow">zen_zZ</span>
+     
+    </p>
+   
+</footer>
+
+<script src="script.js"></script> <!--nhúng javascript-->
+                                  <!--Luôn đặt trước </body> để tránh lỗi-->
+</body>
+</html>

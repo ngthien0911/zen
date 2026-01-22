@@ -1,0 +1,240 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    background: #97d2e8;
+    color: #2c2c2c;
+    line-height: 1.6;
+}
+
+h1, h2 {
+    font-family: 'Playfair Display', serif;
+}
+
+.center {
+    max-width: 700px;
+    margin: auto;
+    text-align: center;
+}
+
+/* HERO */
+.hero 
+{
+    position: relative;
+    height: 70vh;
+    overflow: hidden;
+    color: white;
+}
+
+
+
+
+
+nav {
+    
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    padding: 20px 60px;
+    z-index: 3;
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+    gap: 25px;
+}
+
+nav a:hover {
+    color: #d8cfc0;
+}
+
+.hero-content {
+    height: 80%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.hero h1 {
+    font-size: 60px;
+    letter-spacing: 6px;
+    text-shadow: 0 0 20px rgba(255,255,255,0.3);
+    animation: glow 3s ease-in-out infinite alternate;
+}
+
+@keyframes glow {
+    from {
+        text-shadow: 0 0 10px rgba(255,255,255,0.2);
+    }
+    to {
+        text-shadow: 0 0 25px rgba(245,193,108,0.6);
+    }
+}
+
+
+.btn {
+    margin-top: 25px;
+    padding: 12px 30px;
+    border: 1px solid white;
+    border-radius: 30px;
+    color: white;
+}
+
+.btn:hover {
+    background: white;
+    color: #333;
+}
+
+/* SECTION */
+section {
+    padding: 80px 10%;
+}
+
+section h2 {
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+/* CARDS */
+.cards {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px,1fr));
+    gap: 30px;
+}
+
+.card {
+    background: white;
+    border-radius: 15px;
+    overflow: hidden;
+    text-align: center;
+    box-shadow: 0 10px 25px rgba(0,0,0,.08);
+}
+
+.card img {
+   
+    width: 100%;
+    height: auto;      /* ✅ đổi dòng này */
+    display: block;
+
+}
+
+/* GALLERY */
+.gallery {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 25px;
+}
+
+.gallery img {
+    width: 100%;
+    height: 350px;          /* 🔥 cùng chiều cao */
+    object-fit: cover;      /* cắt nhẹ cho đều */
+    border-radius: 20px;
+    transition: 0.4s ease;
+}
+
+
+.gallery img:hover {
+    transform: scale(1.05);
+}
+
+/* FAN */
+.fan-box {
+    background: #e7dfd3;
+    border-radius: 20px;
+    text-align: center;
+    font-style: italic;
+}
+
+/* FOOTER */
+footer {
+    background: #1f1f1f;
+    color: #ccc;
+    text-align: center;
+    padding: 30px;
+}
+
+footer span {
+    color: #d8cfc0;
+}
+
+/* FADE ANIMATION */
+.fade {
+    opacity: 0;
+    transform: translateY(40px);
+    transition: 0.8s ease;
+}
+
+.fade.show {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+footer {
+    text-align: center;
+    padding: 20px;
+    background: #111;
+    color: #ccc;
+    font-size: 14px;
+}
+
+footer span {
+    color: #f5c16c;
+    cursor: pointer;
+    transition: text-shadow 0.3s ease;
+}
+
+/* hover */
+footer span:hover {
+    text-shadow: 0 0 10px #f5c16c;
+}
+
+.video-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+    gap: 40px;
+    align-items: center;
+}
+
+.video-item {
+    text-align: center;
+}
+
+.video-item h3 {
+    margin-bottom: 15px;
+    font-family: 'Playfair Display', serif;
+}
+
+.video-item iframe {
+    width: 100%;
+    aspect-ratio: 16 / 9;   /* 🔥 giữ đúng tỉ lệ video */
+    border-radius: 20px;
+    box-shadow: 0 15px 30px rgba(0,0,0,0.2);
+}
+.hero-img {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: top;
+    filter: brightness(0.55);
+}
+
+.hero-content,
+nav {
+    position: relative;
+    z-index: 2;
+}
